@@ -1,0 +1,13 @@
+{
+  "student_name": "Joe",
+  "grade_level": 17,
+  "favorite_subject": "computer science",
+  "uses_voice_mode": true,
+  "daily_study_minutes": 30,
+  "favorite_tools": ["calendar", "weather", "notes"],
+  "preferences": {
+    "response_style": "clear and direct",
+    "include_examples": true,
+    "max_answer_length": "medium"
+  }
+}
