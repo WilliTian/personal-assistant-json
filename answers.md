@@ -34,3 +34,13 @@ Checkpoint 7
 Which mistake gave you the clearest error message? Having an array with {} instead of []. It said an object must have key value pairs.
 Which mistake gave you the most confusing error message? Having a ' instead of a " have a weird message with U+0000 must be escaped or something.
 Why do computers reject JSON that humans can still sort of understand? Computers use the syntax to recognize and process it correctly, so the syntax needs to be correct.
+
+Checkpoint 8
+What does your robot JSON describe? A robot's status
+Which fields are strings? robot-id, current-location, and last-command-received
+Which fields are numbers? battery-percentage
+Which fields are booleans? online-status
+Where did you use an array? The list of active tasks.
+Where did you use nesting? The sensor readings
+Which file is easier to read: robot-status.json, robot-status-pretty.json, or robot-status-compact.json? The pretty json
+Which file looks most like what might be sent across a network? The compact json
