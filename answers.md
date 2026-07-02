@@ -22,13 +22,13 @@ Why is the first item not [1]? Computers start counting at 0.
 What command would show the second favorite tool? jq .favorite_tools[1] assistant-profile.json
 
 Checkpoint 5
-What is the difference between jq .student_name and jq -r .student_name?
+What is the difference between jq .student_name and jq -r .student_name? -r gives the raw text of the value in student_name
 Why might raw output be useful in a shell script? The first command returns the value as a string, while the second command formats it just as text. It's useful when you only want the text.
 
 Checkpoint 6
 What does nesting mean in JSON? Putting objects in each other.
 Why does .preferences.response_style need two names separated by a dot? It shows the object preferences' value, response_style.
-What command would extract only max_answer_length?
+What command would extract only max_answer_length? .preferences.max_answer_length
 
 Checkpoint 7
 Which mistake gave you the clearest error message? Having an array with {} instead of []. It said an object must have key value pairs.
